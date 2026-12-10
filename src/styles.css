@@ -1,0 +1,132 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-navy: var(--navy);
+  --color-navy-foreground: var(--navy-foreground);
+  --color-tint: var(--tint);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --shadow-soft: var(--shadow-soft-v);
+  --shadow-lift: var(--shadow-lift-v);
+}
+
+:root {
+  --radius: 0.875rem;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.18 0.02 280);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.18 0.02 280);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.18 0.02 280);
+  --primary: oklch(0.42 0.16 277);
+  --primary-foreground: oklch(1 0 0);
+  --navy: oklch(0.27 0.11 277);
+  --navy-foreground: oklch(1 0 0);
+  --tint: oklch(0.967 0.013 272);
+  --secondary: oklch(0.967 0.013 272);
+  --secondary-foreground: oklch(0.27 0.11 277);
+  --muted: oklch(0.967 0.013 272);
+  --muted-foreground: oklch(0.45 0.03 277);
+  --accent: oklch(0.93 0.03 275);
+  --accent-foreground: oklch(0.27 0.11 277);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(1 0 0);
+  --border: oklch(0.91 0.02 275);
+  --input: oklch(0.88 0.025 275);
+  --ring: oklch(0.42 0.16 277);
+  --shadow-soft-v: 0 1px 2px oklch(0.27 0.11 277 / 0.06), 0 8px 24px -12px oklch(0.27 0.11 277 / 0.18);
+  --shadow-lift-v: 0 2px 4px oklch(0.27 0.11 277 / 0.08), 0 24px 48px -20px oklch(0.27 0.11 277 / 0.35);
+  --overlay-hero: linear-gradient(90deg, oklch(0.2 0.09 277 / 0.88) 0%, oklch(0.2 0.09 277 / 0.55) 55%, oklch(0.2 0.09 277 / 0.15) 100%);
+  --overlay-bottom: linear-gradient(0deg, oklch(0.2 0.09 277 / 0.92) 0%, oklch(0.2 0.09 277 / 0.2) 60%, transparent 100%);
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  html { scroll-behavior: smooth; }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.02em; line-height: 1.05; font-weight: 600; }
+}
+
+/* Fingerprint motif: concentric arcs echoing the G in the logo */
+@utility bg-fingerprint {
+  background-image:
+    repeating-radial-gradient(circle at 85% 30%, transparent 0 14px, oklch(1 0 0 / 0.07) 14px 16px),
+    repeating-radial-gradient(circle at 10% 110%, transparent 0 18px, oklch(1 0 0 / 0.05) 18px 20px);
+}
+@utility bg-fingerprint-light {
+  background-image: repeating-radial-gradient(circle at 100% 0%, transparent 0 14px, oklch(0.42 0.16 277 / 0.06) 14px 16px);
+}
+@utility overlay-hero { background: var(--overlay-hero); }
+@utility overlay-bottom { background: var(--overlay-bottom); }
+@utility container-x { width: 100%; max-width: 76rem; margin-inline: auto; padding-inline: 1.25rem; @media (min-width: 768px) { padding-inline: 2rem; } }
+@utility eyebrow { font-family: var(--font-sans); font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; }
+@utility no-scrollbar { scrollbar-width: none; &::-webkit-scrollbar { display: none; } }
+@utility lift {
+  transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s ease;
+  @media (hover: hover) { &:hover { transform: translateY(-5px); box-shadow: var(--shadow-lift-v); } }
+}
+
+::selection { background: var(--color-primary); color: var(--color-primary-foreground); }
+
+.reveal { opacity: 0; transform: translateY(22px); transition: opacity .8s cubic-bezier(.2,.8,.2,1), transform .8s cubic-bezier(.2,.8,.2,1); }
+.reveal.is-in { opacity: 1; transform: none; }
+
+@keyframes hero-enter { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes hero-image { from { transform: scale(1.02); } to { transform: scale(1.08); } }
+@keyframes hero-float { 0%, 100% { transform: translate3d(0, 0, 0); } 50% { transform: translate3d(0, -12px, 0); } }
+@keyframes line-draw { to { stroke-dashoffset: 0; } }
+@keyframes pattern-drift { from { background-position: 0 0, 0 0; } to { background-position: 28px 18px, -22px 16px; } }
+@keyframes soft-enter { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+
+.hero-enter { opacity: 0; animation: hero-enter .85s cubic-bezier(.2,.8,.2,1) forwards; }
+.hero-image { animation: hero-image 18s ease-in-out infinite alternate; will-change: transform; }
+.hero-line-art { animation: hero-float 7s ease-in-out 2.2s infinite; }
+.hero-draw { stroke-dasharray: 1; stroke-dashoffset: 1; animation: line-draw 1.8s cubic-bezier(.2,.8,.2,1) .45s forwards; }
+.motion-pattern { animation: pattern-drift 24s ease-in-out infinite alternate; }
+.page-enter { animation: soft-enter .65s cubic-bezier(.2,.8,.2,1) both; }
+.amenity-enter { animation: soft-enter .55s cubic-bezier(.2,.8,.2,1) both; }
+.mobile-menu-enter { animation: soft-enter .25s ease-out both; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .hero-enter, .page-enter, .amenity-enter, .mobile-menu-enter { opacity: 1; transform: none; animation: none; }
+  .hero-image, .hero-line-art, .motion-pattern { animation: none; }
+  .hero-draw { stroke-dashoffset: 0; animation: none; }
+  .lift { transition: none; }
+}
