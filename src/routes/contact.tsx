@@ -33,8 +33,9 @@ function Contact() {
         </div>
         <div className="rounded-2xl border border-border bg-card p-6 shadow-soft md:p-8">
           <h2 className="text-3xl">Leave your details</h2>
-          <p className="mb-6 mt-2 text-muted-foreground">We'll save them and open WhatsApp so you can say hello.</p>
+          <p className="mb-6 mt-2 text-muted-foreground">We'll open WhatsApp so you can say hello.</p>
           <LeadForm source="contact" />
+          <p className="mt-6 text-sm text-muted-foreground">Developers, investors and partners: we welcome strategic partnerships and investment conversations. Message us on WhatsApp.</p>
         </div>
       </div>
     </section>

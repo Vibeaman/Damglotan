@@ -2,8 +2,8 @@ import { describe, expect, it } from "vitest";
 import { CLIENT_REVIEWS, FOUNDED_YEAR } from "@/lib/site";
 
 describe("Confirmed company details", () => {
-  it("uses the confirmed founding year 2021", () => {
-    expect(FOUNDED_YEAR).toBe(2021);
+  it("uses the confirmed real estate start year 2023", () => {
+    expect(FOUNDED_YEAR).toBe(2023);
   });
 
   it("keeps the three approved review comments unchanged", () => {

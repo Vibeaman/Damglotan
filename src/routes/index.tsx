@@ -58,7 +58,7 @@ function Hero() {
         <path pathLength={1} className="hero-draw" style={{ animationDelay: "1.05s" }} d="M116 232H158V278H116ZM228 232H276V278H228Z" />
       </svg>
       <div className="container-x flex min-h-[88svh] flex-col justify-end pb-14 pt-24 md:min-h-[80vh] md:justify-center md:pb-24">
-        <p className="hero-enter eyebrow opacity-80">Damglotan Properties · Since 2021</p>
+        <p className="hero-enter eyebrow opacity-80">Damglotan Properties · Since 2023</p>
         <h1 className="hero-enter mt-4 max-w-3xl text-[3.25rem] leading-[0.98] md:text-[5.5rem]" style={{ animationDelay: "90ms" }}>Stop paying rent.<br /><em className="font-medium">Start owning.</em></h1>
         <p className="hero-enter mt-6 max-w-xl text-lg opacity-90 md:text-xl" style={{ animationDelay: "180ms" }}>Detached homes, semi-detached homes, terraces and apartments. Find the home that suits you, then ask us for its location, current price and payment options.</p>
         <div className="hero-enter mt-8 flex flex-col gap-3 sm:flex-row" style={{ animationDelay: "260ms" }}>
@@ -66,7 +66,7 @@ function Hero() {
           <Button asChild variant="ghostLight" size="xl"><a href={wa()} target="_blank" rel="noopener"><WaIcon /> Chat on WhatsApp</a></Button>
         </div>
         <ul className="hero-enter mt-8 flex flex-wrap gap-2 text-sm" style={{ animationDelay: "340ms" }}>
-          {["CAC Registered", "Verified Properties", "Flexible Payment Plans", "Since 2021"].map((c) => (
+          {["CAC Registered", "Verified Properties", "Flexible Payment Plans", "Since 2023"].map((c) => (
             <li key={c} className="flex items-center gap-1.5 rounded-full border border-navy-foreground/25 bg-navy/40 px-3 py-1.5 backdrop-blur"><Check className="size-4" />{c}</li>
           ))}
         </ul>
@@ -280,8 +280,8 @@ function Founder() {
           <blockquote className="mt-8 border-l-4 border-primary pl-6 font-display text-2xl italic leading-snug text-navy md:text-3xl">
             "Real estate is not just about acquiring properties; it is about creating opportunities, building wealth and securing the future."
           </blockquote>
-          <p className="mt-8 text-lg text-muted-foreground">She started Damglotan in 2021 after seeing too many hardworking people lose money to fake deals. Her rule is simple: if she wouldn't buy it for her own family, she won't sell it to yours.</p>
-          <Link to="/about" className="mt-6 inline-flex min-h-11 items-center gap-1 font-semibold text-primary">Our story <ArrowRight className="size-4" /></Link>
+          <p className="mt-8 text-lg text-muted-foreground">With over two decades in business, she turned her focus to real estate to help individuals, families and investors make informed property decisions and reach homeownership.</p>
+          <Link to="/about" className="mt-6 inline-flex min-h-11 items-center gap-1 font-semibold text-primary">Read her story <ArrowRight className="size-4" /></Link>
         </Reveal>
       </div>
     </section>

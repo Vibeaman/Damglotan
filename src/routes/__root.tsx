@@ -108,7 +108,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     ],
     scripts: [{ type: "application/ld+json", children: JSON.stringify({
       "@context": "https://schema.org", "@type": "RealEstateAgent", name: "Damglotan Properties",
-      slogan: "Invest Today... Build Tomorrow.", foundingDate: "2021", telephone: "+2348137510491",
+      slogan: "Invest Today... Build Tomorrow.", foundingDate: "2023", telephone: "+2348137510491",
       founder: { "@type": "Person", name: "Princess Adetutu Makanjuola Kolebaje" },
       areaServed: "Nigeria", sameAs: ["https://instagram.com/damglotan_nigeria"],
     }) }],

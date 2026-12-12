@@ -31,7 +31,7 @@ export const BADGES = {
 };
 
 export const DEFAULT_WA = "Hello Damglotan, I'm interested in your properties.";
-export const FOUNDED_YEAR = 2021;
+export const FOUNDED_YEAR = 2023; // Damglotan Properties (real estate) started 2023. CAC incorporation was Oct 2021.
 export type ClientReview = { name: string; property: string; quote: string };
 // Review comments are the owner's approved copy and stay unchanged.
 // Only the names here should be edited, to the actual clients' names.

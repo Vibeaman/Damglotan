@@ -8,7 +8,7 @@ import { Lightbox } from "@/components/site/Lightbox";
 import { CONTACT } from "@/lib/site";
 
 const T = "About Damglotan Properties | Our story, vision and founder";
-const D = "Founded in 2021 by Princess Adetutu Makanjuola Kolebaje, Damglotan helps Nigerians own genuine property with clear plans.";
+const D = "Led by Princess Adetutu Makanjuola Kolebaje, with over two decades in business, Damglotan Properties helps Nigerians own genuine property with clear plans.";
 export const Route = createFileRoute("/about")({
   head: () => ({ meta: [{ title: T }, { name: "description", content: D }, { property: "og:title", content: T }, { property: "og:description", content: D }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }] }),
   component: About,
@@ -24,6 +24,7 @@ const GOALS = [
   "Deliver communities with real infrastructure, not just plots.",
   "Stay with every client until they hold their keys and documents.",
 ];
+const SKILLS = ["Real Estate Sales", "Property Investment & Advisory", "Client Relationship Management", "Market Research", "Sales Strategy & Negotiation", "Business Management", "Strategic Partnerships"];
 const VALUES = ["Integrity", "Trust", "Professionalism", "Customer Satisfaction", "Innovation", "Education", "Excellence"];
 
 function About() {
@@ -33,7 +34,7 @@ function About() {
       <section className="page-enter py-16 md:py-24">
         <div className="container-x grid gap-10 md:grid-cols-[1.2fr_1fr] md:items-end">
           <div><p className="eyebrow text-primary">Our story</p><h1 className="mt-4 text-5xl md:text-7xl">We started because too many people were getting burnt.</h1></div>
-          <p className="text-lg text-muted-foreground">Since 2021, Damglotan Properties has helped salary earners, young families, business owners and Nigerians abroad buy property without the fear. We check every deal first, put every plan in writing, and pick up the phone when you call.</p>
+          <p className="text-lg text-muted-foreground">Since 2023, Damglotan Properties has helped salary earners, young families, business owners and Nigerians abroad buy property without the fear. We check every deal first, put every plan in writing, and pick up the phone when you call.</p>
         </div>
       </section>
       <img src={office} alt="Damglotan Properties office" className="page-enter h-[50svh] w-full object-cover" style={{ animationDelay: "120ms" }} />
@@ -73,9 +74,14 @@ function About() {
           <div>
             <p className="eyebrow text-primary">Founder & CEO</p>
             <h2 className="mt-4 text-4xl md:text-5xl">Princess Adetutu Makanjuola Kolebaje</h2>
-            <p className="mt-6 text-lg text-muted-foreground">Princess Adetutu Makanjuola Kolebaje is the Founder and CEO of Damglotan Properties, a real estate entrepreneur passionate about property investment, wealth creation and helping people achieve property ownership.</p>
-            <p className="mt-4 text-lg text-muted-foreground">Since 2021 she has built the company on integrity, professionalism, transparency and excellence, connecting people with genuine property opportunities and professional guidance.</p>
+            <p className="mt-6 text-lg text-muted-foreground">I am an entrepreneur, business analyst and real estate consultant, and the Founder & CEO of Damglotan Nigeria Resources Limited. Over more than two decades in business, I have worked across operations, commercial activities and strategy, and learned how to spot opportunities and turn them into value.</p>
+            <p className="mt-4 text-lg text-muted-foreground">Since 2023 I have focused on real estate through Damglotan Properties, the real estate arm of the company in Abuja. I work with property developers to connect individuals, families and investors with genuine property opportunities, and I help people make informed decisions, reach homeownership and build long-term wealth.</p>
+            <p className="mt-4 text-lg text-muted-foreground">I believe lasting success is built on integrity, knowledge and consistency. My vision is to build a reputable real estate brand and make property ownership and investment more accessible.</p>
+            <ul className="mt-6 flex flex-wrap gap-2">
+              {SKILLS.map((s) => <li key={s} className="rounded-full bg-tint px-4 py-2 text-sm font-medium text-navy">{s}</li>)}
+            </ul>
             <blockquote className="mt-8 border-l-4 border-primary pl-6 font-display text-2xl italic text-navy">"Real estate is not just about acquiring properties; it is about creating opportunities, building wealth and securing the future."</blockquote>
+            <p className="mt-6 text-lg font-semibold text-navy">Let's connect, collaborate and create lasting value.</p>
           </div>
         </div>
       </section>

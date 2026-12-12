@@ -82,7 +82,7 @@ export function SiteFooter() {
         <div>
           <Logo light className="h-12" />
           <p className="mt-4 font-display text-2xl italic">Invest Today… Build Tomorrow.</p>
-          <p className="mt-2 text-sm opacity-70">Damglotan Properties · CAC {CONTACT.rcNumber} · Since 2021</p>
+          <p className="mt-2 text-sm opacity-70">Damglotan Properties · CAC {CONTACT.rcNumber} · Real estate since 2023</p>
         </div>
         <div className="grid content-start gap-2 text-[0.95rem]">
           <p className="eyebrow opacity-60">Talk to us</p>

@@ -82,7 +82,7 @@ function Detail() {
             </div>
           )}
           <Button asChild variant="hero" size="xl"><a href={waFor(p)} target="_blank" rel="noopener"><WaIcon /> Ask about this property</a></Button>
-          <div className="rounded-2xl border border-border p-5"><p className="mb-3 font-semibold">Or we'll call you</p><LeadForm variant="short" source="property-detail" property={p.name} /></div>
+          <div className="rounded-2xl border border-border p-5"><p className="mb-3 font-semibold">Or message us on WhatsApp</p><LeadForm variant="short" source="property-detail" property={p.name} /></div>
         </aside>
       </section>
     </>
